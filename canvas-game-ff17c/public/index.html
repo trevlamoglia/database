@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>User Canvas Painting</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>User Canvas Painting</h1>
+    <p>Create your own digital painting directly in the browser.</p>
+  </header>
+
+  <main>
+    <section class="toolbar">
+      <label>
+        Color:
+        <input type="color" id="colorPicker" value="#000000" />
+      </label>
+
+      <label>
+        Brush Size:
+        <input type="range" id="brushSize" min="1" max="100" value="8" />
+      </label>
+
+      <button id="brushBtn">Brush</button>
+      <button id="eraserBtn">Eraser</button>
+      <button id="clearBtn">Clear Canvas</button>
+      <button id="saveBtn">Save Drawing</button>
+    </section>
+
+    <canvas id="paintCanvas" width="900" height="500"></canvas>
+  </main>
+
+  <footer>
+    <p>Built with HTML, CSS, JavaScript, and hosted with Firebase.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

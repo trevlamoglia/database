@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Van Gogh Hangman</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="starry-bg"></div>
+
+  <main class="game-container">
+    <header>
+      <h1>Van Gogh Hangman</h1>
+      <p class="subtitle">Guess the hidden word before the night fades.</p>
+    </header>
+
+    <section class="hangman-section">
+      <canvas id="hangmanCanvas" width="260" height="260"></canvas>
+      <div class="status">
+        <p><strong>Wrong guesses:</strong> <span id="wrongLetters"></span></p>
+        <p><strong>Remaining lives:</strong> <span id="lives"></span></p>
+      </div>
+    </section>
+
+    <section class="word-section">
+      <div id="wordDisplay" class="word-display"></div>
+      <p id="message" class="message"></p>
+    </section>
+
+    <section class="controls">
+      <div class="keyboard" id="keyboard"></div>
+      <button id="resetBtn" class="btn-reset">New Starry Night</button>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

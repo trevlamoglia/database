@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>TeamBoard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="loginPage" class="container">
+        <h1>Welcome to TeamBoard</h1>
+        <p>Login to view and create team updates.</p>
+
+        <form id="loginForm">
+            <input type="text" id="username" placeholder="Enter your name" required>
+            <button type="submit">Login</button>
+        </form>
+    </div>
+
+    <div id="appPage" class="container hidden">
+        <h1>TeamBoard</h1>
+        <p id="welcomeMessage"></p>
+
+        <form id="postForm">
+            <textarea id="postText" placeholder="Write an update..." required></textarea>
+            <button type="submit">Post</button>
+        </form>
+
+        <h2>Posts</h2>
+        <div id="posts"></div>
+
+        <h2>AI Summary</h2>
+        <div id="summary"></div>
+
+        <button id="logoutButton">Logout</button>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
+

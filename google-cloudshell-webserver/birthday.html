@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Birthday Info</title>
+  <link rel="stylesheet" href="birthday_styles.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Birthday Info</h1>
+
+    <label for="birthday">Enter your birthday:</label>
+    <input type="date" id="birthday">
+
+    <button id="submitBtn">Show Info</button>
+
+    <div class="result" id="result" style="display:none;">
+      <p><strong>Zodiac sign:</strong> <span id="zodiac"></span></p>
+      <p><strong>Horoscope of the day:</strong> <span id="horoscope"></span></p>
+      <p><strong>Days until next birthday:</strong> <span id="daysUntil"></span></p>
+      <p><strong>Social Security number guess:</strong> <span id="ssnGuess"></span></p>
+    </div>
+
+    <p class="note">
+      Note: For safety and privacy, this page does not and should not guess or handle Social Security numbers.
+    </p>
+  </div>
+
+  <script src="birthday_script.js"></script>
+</body>
+</html>
